@@ -11,6 +11,6 @@ xl pci-assignable-list
 ```
 ### Marvell SATA Controller
 ```
-xe pci-disable-dom0-access uuid=81a7f836-f48b-cf62-f541-d89d56b3dd56
-/opt/xensource/libexec/xen-cmdline --set-dom0 "xen-pciback.hide=(0000:06:00.0)"
+xe pci-disable-dom0-access uuid=97ea98c7-6b7c-cfa5-efce-1dbd57f133cc
+/opt/xensource/libexec/xen-cmdline --set-dom0 "xen-pciback.hide=(0000:0a:00.0)"
 ```
