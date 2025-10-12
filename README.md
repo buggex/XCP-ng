@@ -21,3 +21,7 @@ xe pci-disable-dom0-access uuid=124e0077-de6f-912f-6ea4-93ab103f4739
 /opt/xensource/libexec/xen-cmdline --set-dom0 "xen-pciback.hide=(0000:41:00.0)"
 ```
 
+### All
+```
+/opt/xensource/libexec/xen-cmdline --set-dom0 "xen-pciback.hide=(0000:0a:00.0)(0000:41:00.0)"
+```
